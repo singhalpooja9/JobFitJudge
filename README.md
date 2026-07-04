@@ -2,7 +2,7 @@
 
 **A calibrated LLM-as-judge for job-posting fit scoring — measured *before* it's trusted.**
 
-[![CI](https://github.com/singhalpooja9/jobfit-judge/actions/workflows/ci.yml/badge.svg)](https://github.com/singhalpooja9/jobfit-judge/actions/workflows/ci.yml)
+[![CI](https://github.com/singhalpooja9/JobFitJudge/actions/workflows/ci.yml/badge.svg)](https://github.com/singhalpooja9/JobFitJudge/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![status](https://img.shields.io/badge/status-working%20eval%20harness-5eead4)
 
@@ -38,8 +38,8 @@ details, no private code. The example profile and postings are placeholders you 
 ## Quickstart (30 seconds, no API key)
 
 ```bash
-git clone https://github.com/singhalpooja9/jobfit-judge
-cd jobfit-judge
+git clone https://github.com/singhalpooja9/JobFitJudge
+cd JobFitJudge
 pip install -e ".[dev]"
 
 python scripts/run_calibration.py --provider mock
