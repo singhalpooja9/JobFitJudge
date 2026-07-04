@@ -1,0 +1,28 @@
+[project]
+name = "jobfit-judge"
+version = "0.1.0"
+description = "A calibrated LLM-as-judge for job-posting fit scoring — measured before it's trusted."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+# Real LLM providers + eval tooling. The core package + tests run WITHOUT these
+# (offline mock), so CI stays green with zero API keys.
+llm = ["litellm>=1.70"]
+eval = ["deepeval>=1.0"]
+charts = ["matplotlib>=3.7", "numpy>=1.24"]
+dev = ["pytest>=7.0", "matplotlib>=3.7", "numpy>=1.24"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["jobfit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

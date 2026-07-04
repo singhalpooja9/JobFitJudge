@@ -1,0 +1,26 @@
+id,human_label,note
+p01,good_fit,senior TPM AI platform - core target
+p02,good_fit,staff conversational AI - exact niche
+p03,good_fit,TPM data platform - on target
+p04,bad_fit,internship / student
+p05,bad_fit,people-manager EM, no program scope
+p06,good_fit,principal TPM ML infra - strong
+p07,bad_fit,quant researcher, PhD required, not TPM
+p08,good_fit,senior TPM developer platform
+p09,bad_fit,non-technical facilities program
+p10,good_fit,TPM II AI/ML - junior-ish but on domain
+p11,bad_fit,entry-level coordinator
+p12,good_fit,group TPM GenAI platform
+p13,bad_fit,hardware-only mechanical eng
+p14,good_fit,senior TPM payments infra - platform scope
+p15,bad_fit,product manager, no ML/platform/program
+p16,good_fit,staff TPM ML eval & governance - perfect
+p17,bad_fit,retail store manager
+p18,good_fit,TPM cloud migration - platform program
+p19,bad_fit,new grad SWE
+p20,bad_fit,non-technical marketing program
+p21,good_fit,senior TPM model deployment - strong
+p22,bad_fit,VP-level head of eng, over-level people role
+p23,good_fit,TPM platform reliability
+p24,bad_fit,individual analyst, not program mgmt
+p25,good_fit,staff TPM agentic AI - exact niche

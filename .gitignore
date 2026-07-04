@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Secrets & env — NEVER commit. This repo runs offline without any of these.
+.env
+.env.*
+*.env
+*token*.json
+*secret*
+*credentials*
+*.pem
+
+# OS
+.DS_Store
+
+# promptfoo local output
+.promptfoo/
+promptfoo-output.*
