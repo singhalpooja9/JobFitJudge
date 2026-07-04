@@ -19,7 +19,8 @@ prompts:
     job posting text.
 
     CANDIDATE PROFILE:
-    Senior/Staff Technical Program Manager, 11 yrs, AI/ML platforms, conversational AI.
+    Senior/Staff Technical Program Manager focused on AI/ML and platform programs
+    (example profile — replace with your own).
 
     JOB POSTING:
     {{posting}}

@@ -1,29 +1,28 @@
-# Candidate Profile (SAMPLE — synthetic, for demo only)
+# Example Candidate Profile — REPLACE WITH YOUR OWN
 
-> This is a representative, fictionalized profile used to exercise the judge on
-> public sample data. It is not anyone's real resume.
+> This is a **fictional, generic example** so the demo runs out of the box. It is
+> nobody's real résumé. To use JobFit Judge for your own search, overwrite this file
+> with your own profile and re-label `ground_truth.csv` (see the README quickstart).
 
 **Target role:** Senior / Staff Technical Program Manager — AI/ML & platform programs
 
-**Summary:** ~11 years leading cross-organizational technology programs. Deep in
-AI/ML program delivery: model evaluation frameworks (precision/recall/FPR/WER),
-vendor POC design, phased rollout, responsible AI. Real-time conversational-AI
-platform experience (ASR/NLU/TTS/VAD). Engineering roots in Java/Spring, Python,
-SQL, AWS, REST APIs.
+**Summary (example):** An experienced technical program manager who leads
+cross-team software and ML programs. Comfortable with model evaluation, platform and
+infrastructure delivery, and vendor tradeoffs. Wants a senior individual-contributor
+program role, not a people-management-only position.
 
 **Seeking:**
 - Level: Senior, Staff, or Principal TPM (not entry-level, not people-manager-only)
-- Domain: AI/ML platforms, conversational AI, developer platforms, data platforms
-- Location: US remote or hybrid (Boston / SF / NYC)
+- Domain: AI/ML platforms, developer platforms, data platforms, infrastructure
+- Location: US remote or hybrid
 
-**Hard preferences (must-haves for a "good_fit"):**
-- Technical program management scope (not pure project coordination)
+**Hard preferences (must-haves for a `good_fit`):**
+- Technical program-management scope (not pure project coordination)
 - AI/ML, platform, infrastructure, or data-heavy programs
-- Individual-contributor TPM track (open to lead, not seeking pure EM)
+- Individual-contributor track (lead is fine; pure engineering-manager is not)
 
-**Anti-fit signals (push toward "bad_fit"):**
+**Anti-fit signals (push toward `bad_fit`):**
 - Internships, new-grad, or junior roles
 - Pure people-management / engineering-manager roles with no program scope
-- Unrelated domains (e.g. hardware-only, non-tech ops) with no AI/platform angle
-- Requirements clearly unmet (e.g. "PhD required", "15+ years", specific
-  clearances)
+- Unrelated domains (e.g. hardware-only, retail, non-tech ops) with no AI/platform angle
+- Requirements clearly unmet (e.g. "PhD required", "15+ years", specific clearances)
